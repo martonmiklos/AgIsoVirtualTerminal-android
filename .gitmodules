@@ -1,0 +1,3 @@
+[submodule "AgIsoVirtualTerminal/Source"]
+	path = AgIsoVirtualTerminal/Source
+	url = git@github.com:martonmiklos/AgIsoVirtualTerminal.git
