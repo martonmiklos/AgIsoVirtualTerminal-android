@@ -1,3 +1,6 @@
 [submodule "AgIsoVirtualTerminal/Source"]
 	path = AgIsoVirtualTerminal/Source
 	url = git@github.com:martonmiklos/AgIsoVirtualTerminal.git
+[submodule "JUCE"]
+	path = JUCE
+	url = git@github.com:juce-framework/JUCE.git

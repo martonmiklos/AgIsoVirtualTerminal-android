@@ -1,0 +1,2 @@
+rootProject.name = 'AgIsoVirtualTerminal'
+include ':app'

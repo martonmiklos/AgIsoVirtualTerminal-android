@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="Gawuks" name="AgIsoVirtualTerminal" projectType="guiapp"
+              useAppConfig="0" addUsingNamespaceToJuceHeader="0" displaySplashScreen="1"
+              jucerFormatVersion="1" companyName="OpenAgriculture">
+  <MAINGROUP id="MoKkMF" name="AgIsoVirtualTerminal">
+    <GROUP id="{83F0F455-52E5-1B3B-3114-A4081C05C937}" name="Source">
+      <FILE id="GBr09p" name="AlarmMaskAudio.cpp" compile="1" resource="0"
+            file="Source/src/AlarmMaskAudio.cpp"/>
+      <FILE id="snoyzA" name="AlarmMaskComponent.cpp" compile="1" resource="0"
+            file="Source/src/AlarmMaskComponent.cpp"/>
+      <FILE id="fI3IIy" name="AppImages.cpp" compile="1" resource="0" file="Source/src/AppImages.cpp"/>
+      <FILE id="Xa2WKA" name="ASCIILogFile.cpp" compile="1" resource="0"
+            file="Source/src/ASCIILogFile.cpp"/>
+      <FILE id="zjWPD7" name="ButtonComponent.cpp" compile="1" resource="0"
+            file="Source/src/ButtonComponent.cpp"/>
+      <FILE id="x1x3NR" name="ConfigureHardwareComponent.cpp" compile="1"
+            resource="0" file="Source/src/ConfigureHardwareComponent.cpp"/>
+      <FILE id="AGAdzy" name="ConfigureHardwareWindow.cpp" compile="1" resource="0"
+            file="Source/src/ConfigureHardwareWindow.cpp"/>
+      <FILE id="fR2u2e" name="ContainerComponent.cpp" compile="1" resource="0"
+            file="Source/src/ContainerComponent.cpp"/>
+      <FILE id="dNkOrI" name="DataMaskComponent.cpp" compile="1" resource="0"
+            file="Source/src/DataMaskComponent.cpp"/>
+      <FILE id="aloyYy" name="DataMaskRenderAreaComponent.cpp" compile="1"
+            resource="0" file="Source/src/DataMaskRenderAreaComponent.cpp"/>
+      <FILE id="BP0QxM" name="InputBooleanComponent.cpp" compile="1" resource="0"
+            file="Source/src/InputBooleanComponent.cpp"/>
+      <FILE id="c7kbFp" name="InputListComponent.cpp" compile="1" resource="0"
+            file="Source/src/InputListComponent.cpp"/>
+      <FILE id="wzGAOk" name="InputNumberComponent.cpp" compile="1" resource="0"
+            file="Source/src/InputNumberComponent.cpp"/>
+      <FILE id="teRtUN" name="InputStringComponent.cpp" compile="1" resource="0"
+            file="Source/src/InputStringComponent.cpp"/>
+      <FILE id="B6OWmG" name="JuceManagedWorkingSetCache.cpp" compile="1"
+            resource="0" file="Source/src/JuceManagedWorkingSetCache.cpp"/>
+      <FILE id="yjLFwz" name="KeyComponent.cpp" compile="1" resource="0"
+            file="Source/src/KeyComponent.cpp"/>
+      <FILE id="wUcuu1" name="LoggerComponent.cpp" compile="1" resource="0"
+            file="Source/src/LoggerComponent.cpp"/>
+      <FILE id="YQ1jQo" name="Main.cpp" compile="1" resource="0" file="Source/src/Main.cpp"/>
+      <FILE id="ERCMa2" name="ObjectPointerComponent.cpp" compile="1" resource="0"
+            file="Source/src/ObjectPointerComponent.cpp"/>
+      <FILE id="KtaXUC" name="OutputEllipseComponent.cpp" compile="1" resource="0"
+            file="Source/src/OutputEllipseComponent.cpp"/>
+      <FILE id="GGKiim" name="OutputLinearBarGraphComponent.cpp" compile="1"
+            resource="0" file="Source/src/OutputLinearBarGraphComponent.cpp"/>
+      <FILE id="BZVtOB" name="OutputLineComponent.cpp" compile="1" resource="0"
+            file="Source/src/OutputLineComponent.cpp"/>
+      <FILE id="zXhRHR" name="OutputMeterComponent.cpp" compile="1" resource="0"
+            file="Source/src/OutputMeterComponent.cpp"/>
+      <FILE id="l7f6sc" name="OutputNumberComponent.cpp" compile="1" resource="0"
+            file="Source/src/OutputNumberComponent.cpp"/>
+      <FILE id="kCRhFx" name="OutputPolygonComponent.cpp" compile="1" resource="0"
+            file="Source/src/OutputPolygonComponent.cpp"/>
+      <FILE id="XD2AVc" name="OutputRectangleComponent.cpp" compile="1" resource="0"
+            file="Source/src/OutputRectangleComponent.cpp"/>
+      <FILE id="yJzXtE" name="OutputStringComponent.cpp" compile="1" resource="0"
+            file="Source/src/OutputStringComponent.cpp"/>
+      <FILE id="Hr30N2" name="PictureGraphicComponent.cpp" compile="1" resource="0"
+            file="Source/src/PictureGraphicComponent.cpp"/>
+      <FILE id="fdaJvS" name="ServerMainComponent.cpp" compile="1" resource="0"
+            file="Source/src/ServerMainComponent.cpp"/>
+      <FILE id="HwIwDm" name="ShortcutsWindow.cpp" compile="1" resource="0"
+            file="Source/src/ShortcutsWindow.cpp"/>
+      <FILE id="X8xViI" name="SoftKeyMaskComponent.cpp" compile="1" resource="0"
+            file="Source/src/SoftKeyMaskComponent.cpp"/>
+      <FILE id="dwQCxE" name="SoftkeyMaskRenderArea.cpp" compile="1" resource="0"
+            file="Source/src/SoftkeyMaskRenderArea.cpp"/>
+      <FILE id="PrRp78" name="StringEncodingConversions.cpp" compile="1"
+            resource="0" file="Source/src/StringEncodingConversions.cpp"/>
+      <FILE id="x7caSg" name="WorkingSetComponent.cpp" compile="1" resource="0"
+            file="Source/src/WorkingSetComponent.cpp"/>
+      <FILE id="MWlAxr" name="WorkingSetSelectorComponent.cpp" compile="1"
+            resource="0" file="Source/src/WorkingSetSelectorComponent.cpp"/>
+    </GROUP>
+    <FILE id="Sprxif" name="smallLogo.png" compile="0" resource="1" file="Source/doc/smallLogo.png"/>
+    <FILE id="PESyEQ" name="smallLogo_for_windowicon.png" compile="0" resource="1"
+          file="Source/doc/smallLogo_for_windowicon.png"/>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1"/>
+  <EXPORTFORMATS>
+    <ANDROIDSTUDIO targetFolder="Builds/Android" externalLibraries="PRIVATE isobus::Isobus isobus::HardwareIntegration isobus::Utility"
+                   smallIcon="PESyEQ" bigIcon="Sprxif">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="AgIsoVirtualTerminal"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="AgIsoVirtualTerminal"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_core" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_basics" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../JUCE/modules"/>
+      </MODULEPATHS>
+    </ANDROIDSTUDIO>
+  </EXPORTFORMATS>
+</JUCERPROJECT>
