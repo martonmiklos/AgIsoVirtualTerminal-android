@@ -1,0 +1,6 @@
+*.lock
+*.bin
+AgIsoVirtualTerminal/Builds/Android/.gradle
+AgIsoVirtualTerminal/Builds/Android/.idea
+AgIsoVirtualTerminal/Builds/Android/*.hprof
+AgIsoVirtualTerminal/Builds/Android/app/.cxx
