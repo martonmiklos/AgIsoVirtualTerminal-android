@@ -2,6 +2,8 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$/../../.." vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../AgIsoStack-plus-plus" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../Source" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../../../JUCE" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../../../../AgIsoVirtualTerminal/build/Desktop-Debug/_deps/juce-src" vcs="Git" />
   </component>

@@ -3716,6 +3716,8 @@ if (ANDROID)
     target_link_libraries(${BINARY_NAME} PRIVATE usb-1.0)
     target_include_directories(${BINARY_NAME} PRIVATE ${libusb_SOURCE_DIR}/libusb)
     target_include_directories(${BINARY_NAME} PRIVATE ${libusb_SOURCE_DIR})
+    target_include_directories(HardwareIntegration PRIVATE ${libusb_SOURCE_DIR}/libusb)
+    target_include_directories(HardwareIntegration PRIVATE ${libusb_SOURCE_DIR})
     add_dependencies(${BINARY_NAME} usb-1.0)
 endif()
 
