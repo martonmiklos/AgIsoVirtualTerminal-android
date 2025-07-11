@@ -5,6 +5,9 @@ cmake_minimum_required(VERSION 3.4.1)
 
 project(juce_jni_project)
 
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
 set(BINARY_NAME "juce_jni")
 
 set(OBOE_DIR "../../../../JUCE/modules/juce_audio_devices/native/oboe")
