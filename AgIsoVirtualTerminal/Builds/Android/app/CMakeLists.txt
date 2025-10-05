@@ -32,6 +32,7 @@ list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_LIST_DIR}/../../../Source/cmake")
 
 find_package(CAN_Stack MODULE)
 find_package(Threads REQUIRED)
+find_package(git_version MODULE)
 
 enable_language(ASM)
 
@@ -3729,6 +3730,7 @@ find_library(android "android")
 find_library(glesv2 "GLESv2")
 find_library(egl "EGL")
 
+
 target_link_libraries( ${BINARY_NAME}
     PRIVATE isobus::Isobus isobus::HardwareIntegration isobus::Utility
     ${log}
@@ -3737,4 +3739,5 @@ target_link_libraries( ${BINARY_NAME}
     ${egl}
     "cpufeatures"
     "oboe"
+    PUBLIC cmake_git_version_tracking
 )
