@@ -5,7 +5,7 @@ cmake_minimum_required(VERSION 3.4.1)
 
 project(juce_jni_project)
 
-set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 set(BINARY_NAME "juce_jni")
@@ -3706,7 +3706,7 @@ if (ANDROID)
     FetchContent_Declare(
             libusb
             GIT_REPOSITORY https://github.com/libusb/libusb-cmake
-            GIT_TAG        v1.0.28-0
+            GIT_TAG        v1.0.29-0
     )
     set(LIBUSB_BUILD_EXAMPLES OFF CACHE INTERNAL "")
     set(LIBUSB_BUILD_TESTS OFF CACHE INTERNAL "")
