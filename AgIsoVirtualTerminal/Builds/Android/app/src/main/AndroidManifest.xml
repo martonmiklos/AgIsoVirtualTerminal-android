@@ -7,12 +7,14 @@
   <!-- for IOP storage -->
   <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28"/>
   <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"/>
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
   <!-- <uses-permission android:name="android.permission.INTERNET"/> -->
   <uses-permission android:name="android.permission.USB_PERMISSION" />
-  <application android:label="AgIsoVT" android:name="com.rmsl.juce.JuceApp" android:theme="@android:style/Theme.Light.NoTitleBar" android:icon="@mipmap/agisovt" android:hardwareAccelerated="false">
+  <application android:label="AgIsoVT" android:name="com.rmsl.juce.JuceApp" android:theme="@android:style/Theme.Light.NoTitleBar.Fullscreen" android:icon="@mipmap/agisovt" android:hardwareAccelerated="false">
     <activity android:name="com.rmsl.juce.JuceActivity" android:configChanges="keyboard|keyboardHidden|orientation|screenSize|navigation"
               android:screenOrientation="unspecified" android:launchMode="singleTask" android:hardwareAccelerated="true"
-              android:exported="true">
+              android:exported="true"
+              android:keepScreenOn="true">
       <intent-filter>
         <action android:name="android.intent.action.MAIN"/>
         <category android:name="android.intent.category.LAUNCHER"/>

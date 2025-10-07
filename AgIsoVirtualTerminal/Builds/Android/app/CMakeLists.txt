@@ -3708,34 +3708,10 @@ if( JUCE_BUILD_CONFIGURATION MATCHES "RELEASE" )
     target_compile_options( ${BINARY_NAME} PRIVATE "-fsigned-char" )
 endif()
 
-if (ANDROID)
-    include(FetchContent)
-    FetchContent_Declare(
-            libusb
-            GIT_REPOSITORY https://github.com/libusb/libusb-cmake
-            GIT_TAG        v1.0.29-0
-    )
-    set(LIBUSB_BUILD_EXAMPLES OFF CACHE INTERNAL "")
-    set(LIBUSB_BUILD_TESTS OFF CACHE INTERNAL "")
-    set(LIBUSB_ENABLE_LOGGING OFF CACHE INTERNAL "")
-    set(LIBUSB_BUILD_DOCS OFF CACHE INTERNAL "")
-    set(LIBUSB_USE_SYSTEM_LIBRARIES OFF CACHE INTERNAL "")
-    FetchContent_MakeAvailable(libusb)
-
-    message(AUTHOR_WARNING "Linking statically to libusb (via FetchContent) for Android.")
-    target_link_libraries(${BINARY_NAME} PRIVATE usb-1.0)
-    target_include_directories(${BINARY_NAME} PRIVATE ${libusb_SOURCE_DIR}/libusb)
-    target_include_directories(${BINARY_NAME} PRIVATE ${libusb_SOURCE_DIR})
-    target_include_directories(HardwareIntegration PRIVATE ${libusb_SOURCE_DIR}/libusb)
-    target_include_directories(HardwareIntegration PRIVATE ${libusb_SOURCE_DIR})
-    add_dependencies(${BINARY_NAME} usb-1.0)
-endif()
-
 find_library(log "log")
 find_library(android "android")
 find_library(glesv2 "GLESv2")
 find_library(egl "EGL")
-
 
 target_link_libraries( ${BINARY_NAME}
     PRIVATE isobus::Isobus isobus::HardwareIntegration isobus::Utility
